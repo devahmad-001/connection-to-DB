@@ -1,10 +1,9 @@
-import Button from "@/components/button/button";
+import HomePage from "@/components/homepage/Homepage";
 
-export default function Home() {
+export default function PHome() {
   return (
     <>
-      <h1>Home page </h1>
-      <Button title="Click here"/>
+      <HomePage/>
     </>
   );
 }
