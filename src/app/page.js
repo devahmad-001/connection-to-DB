@@ -10,7 +10,7 @@ export default function Home() {
   const dataSaver = async (data) => {
     try {
       const response =await axios.post('/api/users',data)
-      console.log(response.data);
+      alert(response.data);
       
     } catch (error) {
       console.log(error);
